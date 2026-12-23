@@ -66,7 +66,7 @@ app.use('/api/docs', docsRoutes);
 // Global Error Handler
 app.use(errorHandler);
 
-if (process.env.NODE_ENV !== 'test') {
+if (process.env.NODE_ENV !== 'test' && !process.env.VERCEL) {
   app.listen(PORT, () => {
     console.log(`🚀 SHOPNOVA REST Server running on http://localhost:${PORT}`);
     console.log(`📚 OpenAPI Docs available at http://localhost:${PORT}/api/docs`);

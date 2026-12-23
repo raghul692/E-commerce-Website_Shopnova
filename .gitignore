@@ -12,6 +12,7 @@ build/
 # Database
 server/prisma/*.db
 server/prisma/*.db-journal
+!server/prisma/dev.db
 
 # Environment variables
 .env
